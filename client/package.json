@@ -1,0 +1,19 @@
+{
+  "name": "react_app",
+  "version": "1.0.0",
+  "description": "This is a react app for frontend mgmt of demo app.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "author": "Deepak Rai",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "react": "^19.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
